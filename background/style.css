@@ -1,0 +1,11 @@
+body{
+    background-image:url(universe.jpeg.jpg);
+    color: white;
+    background-size: cover;
+    text-align: center;
+}
+.btn{
+    padding: 6px 12px;
+    background-color: white;
+    border: none;
+}
